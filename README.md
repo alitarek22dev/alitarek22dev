@@ -1,16 +1,61 @@
-## Hi there 👋
+<h1 align="center">Ali Tarek Abo Ghanima</h1>
 
-<!--
-**alitarek22dev/alitarek22dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><b>Junior Flutter Developer</b> · Egypt</p>
 
-Here are some ideas to get you started:
+<p align="center">
+I build mobile apps end to end in Flutter, from the screens down to Firebase and REST APIs.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+### What I've built
+
+**[Smart Student Attendance System](https://github.com/alitarek22dev/smart-student-attendance-system)** · graduation project
+
+`Flutter` `Firebase` `REST API`
+
+Face-recognition attendance for a university. I built the Flutter client end to end: admin and student interfaces, both dashboards, and the daily and monthly reports with Excel and PDF export. The app talks to an external face-recognition backend over HTTP, with Firebase Authentication, Cloud Firestore and Firebase Storage behind it.
+
+**[Eventley](https://github.com/alitarek22dev/Eventley)** · event management app
+
+`Flutter` `Localization` `Theming`
+
+Onboarding, authentication and password reset, event categories, event creation and favourites, with Arabic and English localisation, light and dark themes, and local persistence.
+
+**[Islami](https://github.com/alitarek22dev/islami_app)** · Islamic companion app
+
+`Flutter` `JSON` `Navigation`
+
+Quran, Hadith, Sebha, Radio and prayer times, with section content rendered from local JSON and bundled assets.
+
+**[Space App](https://github.com/alitarek22dev/space-app)** · space exploration app
+
+`Flutter` `3D models` `Reusable widgets`
+
+Planets and space content with 3D models, navigation between screens, and a set of reusable widgets across the UI.
+
+---
+
+### Right now
+
+- Finishing my Computer Science degree at Misr Higher Institute for Engineering and Technology
+- Learning React Native after the Flutter track at Route Academy
+- Looking for my first full-time Flutter role
+
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ali-tarek-abo-ghanima-314813378">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:aliaboghanima2@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
