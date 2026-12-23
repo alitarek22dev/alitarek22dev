@@ -23,6 +23,12 @@ I build mobile apps end to end in Flutter, from the screens down to Firebase and
 
 Face-recognition attendance for a university. I built the Flutter client end to end: admin and student interfaces, both dashboards, and the daily and monthly reports with Excel and PDF export. The app talks to an external face-recognition backend over HTTP, with Firebase Authentication, Cloud Firestore and Firebase Storage behind it.
 
+**[Movie App](https://github.com/alitarek22dev/movie_app)** · movie discovery app
+
+`Flutter` `Cubit` `Firebase`
+
+Category browsing, search and a full movie details screen with cast, screenshots and similar titles. Built feature-first in clean architecture, with email and Google sign-in, and the watch list and history kept in Cloud Firestore.
+
 **[Eventley](https://github.com/alitarek22dev/Eventley)** · event management app
 
 `Flutter` `Localization` `Theming`
